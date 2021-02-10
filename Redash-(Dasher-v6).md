@@ -5,3 +5,9 @@ With a state-of-the-art language model, as well as support for custom models
 so it can be maintained, incorporated in other AAC systems, and extended.
 
 The addition of any features beyond the original functionality of Dasher will be deferred until parity between the old and new versions is reached. (No feature creep!)
+
+# Architecture
+
+TODO: Add image after ams-documentation branch is merged in.
+
+
