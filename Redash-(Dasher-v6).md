@@ -8,6 +8,6 @@ The addition of any features beyond the original functionality of Dasher will be
 
 # Architecture
 
-TODO: Add image after ams-documentation branch is merged in.
+![Architecture](documents/Architecture.png)
 
 
