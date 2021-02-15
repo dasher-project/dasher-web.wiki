@@ -13,10 +13,10 @@ The addition of any features beyond the original functionality of Dasher will be
 # Developer Guide
 The following guides have been written for developers.
 
--   [Specification](Specification/) of Dasher Version Six. Unfinished at time of
+-   [Specification](https://github.com/dasher-project/redash/tree/master/documents/Specification) of Dasher Version Six. Unfinished at time of
     writing but still useful for terminology.
 
--   [Loading Notes](Loading.md) describes how the Dasher Version Six web code
+-   [Loading Notes](https://github.com/dasher-project/redash/blob/master/documents/Loading.md) describes how the Dasher Version Six web code
     gets loaded in a browser, standalone app, or custom keyboard.
 
 ## Notes for developers of the browser code
