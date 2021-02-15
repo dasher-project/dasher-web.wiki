@@ -8,6 +8,5 @@ The addition of any features beyond the original functionality of Dasher will be
 
 # Architecture
 
-![Architecture](documents/Architecture.png)
-
+![](documents/Architecture.png)
 
