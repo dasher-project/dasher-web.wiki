@@ -10,7 +10,7 @@ The addition of any features beyond the original functionality of Dasher will be
 
 ![Architecture](https://github.com/dasher-project/redash/blob/master/documents/Architecture.png)
 
-# Developer Guides
+# Developer Guide
 The following guides have been written for developers.
 
 -   [Specification](Specification/) of Dasher Version Six. Unfinished at time of
