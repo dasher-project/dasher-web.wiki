@@ -74,7 +74,7 @@ We have a number of sub-teams working on particular areas
 If you are a user you are welcome to join the google group: https://groups.google.com/g/dasher-users
 For anyone involved in coding work see https://groups.google.com/g/dasher-redesign
 
-We also have a slack channel - but as a lot of the team aren't on there we are pushing GitHub discussions. 
+We also have a slack channel - but as a lot of the team aren't on there we are pushing [GitHub discussions](https://github.com/dasher-project/redash/discussions). 
 
 Each month we do a google meet call. 
 
