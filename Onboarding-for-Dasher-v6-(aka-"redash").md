@@ -39,7 +39,7 @@ Have a read of the original manual [here](https://www.inference.org.uk/dasher/do
 
 There was also a game mode - that is available on the Linux version. See a video of this in action [here](https://www.youtube.com/watch?v=54AdL9KTjBs&feature=youtu.be). 
 
-## Did it ever research? Evidence of how efficient it was
+## Was it ever researched? Evidence of how efficient it was?
 
 Yes. Take a look at the publications [here](http://www.inference.org.uk/dasher/Publications.html). A lot of commercial entities have looked at fast text entry for alternative mouse systems such as eyegaze and headmice. Dasher typically is seen as one of the fastest modes of writing. 
 
@@ -47,7 +47,7 @@ Yes. Take a look at the publications [here](http://www.inference.org.uk/dasher/P
 
 Two reasons really:
 
-1. The codebase is not easy to work with - the different versions are not on parity of features. So its hard to keep them up-to-date. As well as add features or fix bugs
+1. The codebase is not easy to work with - the different versions are not on parity of features. So it's hard to keep them up-to-date. As well as add features or fix bugs
 2. The language model is thought to be improved.
 
 ## So wheres the code?
