@@ -84,3 +84,15 @@ Yes. All are [here](https://drive.google.com/drive/folders/1TxyeedQI6d37qSRt0Kj_
 
 - [The ongoing notes](https://docs.google.com/document/d/1bOu_fkynNfd95v69jQCudXs_A5iRyzDEEjCuvF1r9cY/edit?usp=sharing)
 - [The roadmap](https://docs.google.com/document/d/17EPhMZTcMpDF3uzNU28FpQzsqSS_RgbK8tgxK2Vh_c8/edit?usp=sharing)
+
+## What do all the terms mean in dasher? How *should* it work?!
+
+Have a read of the [specification guide](https://github.com/dasher-project/redash/blob/master/documents/Specification/readme.md)
+
+## How do I get going with the code?
+
+Read the [contributing guide](https://github.com/dasher-project/redash/blob/master/documents/Contributing.md).
+
+## How does the current code all work?
+
+Read [This](https://github.com/dasher-project/redash/blob/master/documents/Loading.md). 
