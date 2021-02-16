@@ -71,4 +71,13 @@ We have a number of sub-teams working on particular areas
 If you are a user you are welcome to join the google group: https://groups.google.com/g/dasher-users
 For anyone involved in coding work see https://groups.google.com/g/dasher
 
-We also have a slack channel - but as the lot of the team arent on there we are pushing GitHub discussions. 
+We also have a slack channel - but as a lot of the team aren't on there we are pushing GitHub discussions. 
+
+Each month we do a google meet call. 
+
+## Any docs I should be are of? 
+
+Yes. All are [here](https://drive.google.com/drive/folders/1TxyeedQI6d37qSRt0Kj_tADgzWn8mWit?usp=sharing). The main ones being:
+
+- [The ongoing notes](https://docs.google.com/document/d/1bOu_fkynNfd95v69jQCudXs_A5iRyzDEEjCuvF1r9cY/edit?usp=sharing)
+- [The roadmap](https://docs.google.com/document/d/17EPhMZTcMpDF3uzNU28FpQzsqSS_RgbK8tgxK2Vh_c8/edit?usp=sharing)
