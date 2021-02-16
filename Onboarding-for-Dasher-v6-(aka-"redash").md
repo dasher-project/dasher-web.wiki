@@ -49,6 +49,7 @@ Two reasons really:
 
 1. The codebase is not easy to work with - the different versions are not on parity of features. So it's hard to keep them up-to-date. As well as add features or fix bugs
 2. The language model is thought to be improved.
+3. The original code was under GPL v3. A number of commercial AT companies always wanted to make use of dasher but found no way around integrating GPL code into their commercial software. New code is under MIT and we welcome commercial entities to get involved in the project. But *please* - if you are a commercial organisation please please please get involved in the direction and codebase of this project. Yes - you don't have to. But we would very much like you would. If you don't be too surprised if the code one day changes and your commercial version is left behind. Be part of the group. Don't just borrow. 
 
 ## So wheres the code?
 
