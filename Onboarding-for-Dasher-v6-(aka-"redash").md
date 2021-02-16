@@ -45,11 +45,13 @@ Yes. Take a look at the publications [here](http://www.inference.org.uk/dasher/P
 
 ## Why are you trying to re-develop it?
 
-Two reasons really:
+A few reasons:
 
 1. The codebase is not easy to work with - the different versions are not on parity of features. So it's hard to keep them up-to-date. As well as add features or fix bugs
 2. The language model is thought to be improved.
 3. The original code was under GPL v3. A number of commercial AT companies always wanted to make use of dasher but found no way around integrating GPL code into their commercial software. New code is under MIT and we welcome commercial entities to get involved in the project. But *please* - if you are a commercial organisation please please please get involved in the direction and codebase of this project. Yes - you don't have to. But we would very much like you would. If you don't be too surprised if the code one day changes and your commercial version is left behind. Be part of the group. Don't just borrow. 
+4. Although dasher is amazing - few people take it up. We feel this is because the documentation and guides on usage could be better. We hope to improve on that with a fresh new UI. 
+
 
 ## So wheres the code?
 
