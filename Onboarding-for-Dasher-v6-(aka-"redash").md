@@ -26,9 +26,9 @@ Dasher was originally developed at Cambridge University by [David Mackay](http:/
 
 David wanted to help making text entry faster and dasher is what came out of that. For a far more interesting and detailed look as to how it works have a watch of his talk for Google
 
-[![Dasher: information-efficient text entry](https://yt-embed.herokuapp.com/embed?v=ie9Se7FneXE)](https://www.youtube.com/watch?v= ie9Se7FneXE "Dasher: information-efficient text entry")
+[![Dasher: information-efficient text entry](https://yt-embed.herokuapp.com/embed?v=ie9Se7FneXE)](https://www.youtube.com/watch?v=ie9Se7FneXE "Dasher: information-efficient text entry")
 
-In 2016 David sadly passed away. The team from the original inference group have moved onto new ventures - but many of the original team are still involved in some way or another with the original code base or new code base being developed.  
+In 2016 David sadly passed away. The team from the original inference group have moved onto new ventures - but many of the original team are still involved in some way or another with the original code base or new codebase being developed.  
 
 ## Who uses it?
 
@@ -66,3 +66,9 @@ We have a number of sub-teams working on particular areas
 - Output Methods
 - User evaluation 
 
+## How do I chat with everyone? 
+
+If you are a user you are welcome to join the google group: https://groups.google.com/g/dasher-users
+For anyone involved in coding work see https://groups.google.com/g/dasher
+
+We also have a slack channel - but as the lot of the team arent on there we are pushing GitHub discussions. 
