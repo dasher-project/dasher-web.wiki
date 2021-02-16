@@ -60,14 +60,41 @@ The language model can be found at https://github.com/google-research/mozolm
 
 ## Who's working on this?
 
+**Note: The vast majority of the team are donating time to this project. Although people work for organisations such as Google it does not mean these organisations are officially working on the project. **
+
 We have a number of sub-teams working on particular areas
 
 - Engineering
+
+Jim Hawkins 
+Adam Spickard 
+Jay Beavers
+Jeremy Cope
+
 - Language modelling
+
+Brian Roark
+Alexander (Sasha) 
+
 - UX
+
+Jen Spatz
+Claire Hansford 
+
 - Input Methods
+
+Will Wade
+Jim Hawkins
+Jay Beavers
+
 - Output Methods
+
+Jeremy Cope
+
 - User evaluation 
+
+Will Wade
+
 
 ## How do I chat with everyone? 
 
