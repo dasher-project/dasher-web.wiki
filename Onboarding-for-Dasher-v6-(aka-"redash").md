@@ -1,0 +1,68 @@
+# Welcome!
+
+So you are interested in joining the dasher v6 group. What's it all about and how to engage with the group are all below!
+
+## The 30 second video
+
+[![Dasher: 30s intro](https://yt-embed.herokuapp.com/embed?v=QOzmX2WpPZY)](https://www.youtube.com/watch?v=QOzmX2WpPZY "Dasher:30s intro")
+
+## In detail
+
+Dasher is a zooming interface. You point where you want to go, and the display zooms in wherever you point. The world into which you are zooming is painted with letters, so that any point you zoom in on corresponds to a piece of text. The more you zoom in, the longer the piece of text you have written. You choose what you write by choosing where to zoom.
+
+In the example to the right, the user is writing "Hello,_how_are_you?". ![Dasher gif](http://www.inference.org.uk/dasher/images/newdasher.gif)
+
+To make the interface efficient, we use the predictions of a language model to determine how much of the world is devoted to each piece of text. Probable pieces of text are given more space, so they are quick and easy to select. Improbable pieces of text (for example, text with spelling mistakes) are given less space, so they are harder to write. The language model learns all the time: if you use a novel word once, it is easier to write next time.
+
+A big advantage of Dasher over other predictive text-entry interfaces that offer word-completions to the user is that it is mode-free: the user does not need to switch from a writing mode to an "accept-model-predictions" mode.
+
+Another advantage is that it is easy to train the model on any writing style: simply load up an example file, then write away!
+
+For a longer (3 page) version of this see [here](http://www.inference.org.uk/dasher/Novice.html)
+
+## A bit of brief history
+
+Dasher was originally developed at Cambridge University by [David Mackay](http://www.inference.org.uk/mackay/). David led the inference group at Cambridge which was involved with machine learning and information theory research projects. Outputs included dasher and other text entry systems. These were found to be useful by a broad range of people - but most usefully disabled computer users. 
+
+David wanted to help making text entry faster and dasher is what came out of that. For a far more interesting and detailed look as to how it works have a watch of his talk for Google
+
+[![Dasher: information-efficient text entry](https://yt-embed.herokuapp.com/embed?v=ie9Se7FneXE)](https://www.youtube.com/watch?v= ie9Se7FneXE "Dasher: information-efficient text entry")
+
+In 2016 David sadly passed away. The team from the original inference group have moved onto new ventures - but many of the original team are still involved in some way or another with the original code base or new code base being developed.  
+
+## Who uses it?
+
+
+## How do you learn to use it?
+
+Have a read of the original manual [here](https://www.inference.org.uk/dasher/download/papers/Manual.pdf). 
+
+There was also a game mode - that is available on the Linux version. See a video of this in action [here](https://www.youtube.com/watch?v=54AdL9KTjBs&feature=youtu.be). 
+
+## Did it ever research? Evidence of how efficient it was
+
+Yes. Take a look at the publications [here](http://www.inference.org.uk/dasher/Publications.html). A lot of commercial entities have looked at fast text entry for alternative mouse systems such as eyegaze and headmice. Dasher typically is seen as one of the fastest modes of writing. 
+
+## Why are you trying to re-develop it?
+
+Two reasons really:
+
+1. The codebase is not easy to work with - the different versions are not on parity of features. So its hard to keep them up-to-date. As well as add features or fix bugs
+2. The language model is thought to be improved.
+
+## So wheres the code?
+
+Code is currently being worked on in the redash repo. https://github.com/dasher-project/redash 
+The language model can be found at https://github.com/google-research/mozolm
+
+## Who's working on this?
+
+We have a number of sub-teams working on particular areas
+
+- Engineering
+- Language modelling
+- UX
+- Input Methods
+- Output Methods
+- User evaluation 
+
