@@ -103,7 +103,7 @@ For anyone involved in coding work see https://groups.google.com/g/dasher-redesi
 
 We also have some slack channels on OpenAAC (watch this space..) 
 
-Each month we do a google meet call. You can subscribe to a group calendar of all meetings [here](https://calendar.google.com/calendar/ical/s484vvp1tt5s5uaskpb8qg14bs%40group.calendar.google.com/public/basic.ics) 
+Each month we do a google meet call. You can subscribe to a group calendar of all meetings [here](https://calendar.google.com/calendar/ical/s484vvp1tt5s5uaskpb8qg14bs%40group.calendar.google.com/public/basic.ics) (NB: If you use a Mac and use Outlook for your day to day diary - see [here](https://support.microsoft.com/en-us/office/sync-your-icloud-calendar-with-outlook-for-mac-c9c67e41-274f-4527-ae5e-ea1003d89fc5) for how to display it in Outlook). 
 
 ## Any docs I should be are of? 
 
