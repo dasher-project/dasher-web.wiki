@@ -103,7 +103,7 @@ For anyone involved in coding work see https://groups.google.com/g/dasher-redesi
 
 We also have a slack channel - but as a lot of the team aren't on there we are pushing [GitHub discussions](https://github.com/dasher-project/redash/discussions). 
 
-Each month we do a google meet call. 
+Each month we do a google meet call. You can subscribe to a group calendar of all meetings [here](https://calendar.google.com/calendar/ical/s484vvp1tt5s5uaskpb8qg14bs%40group.calendar.google.com/public/basic.ics) 
 
 ## Any docs I should be are of? 
 
