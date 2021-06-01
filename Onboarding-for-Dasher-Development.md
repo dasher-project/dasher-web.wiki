@@ -101,7 +101,7 @@ Will Wade
 If you are a user you are welcome to join the google group: https://groups.google.com/g/dasher-users
 For anyone involved in coding work see https://groups.google.com/g/dasher-redesign
 
-We also have a slack channel - but as a lot of the team aren't on there we are pushing [GitHub discussions](https://github.com/dasher-project/redash/discussions). 
+We also have some slack channels on OpenAAC (watch this space..) 
 
 Each month we do a google meet call. You can subscribe to a group calendar of all meetings [here](https://calendar.google.com/calendar/ical/s484vvp1tt5s5uaskpb8qg14bs%40group.calendar.google.com/public/basic.ics) 
 
