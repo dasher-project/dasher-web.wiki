@@ -8,7 +8,7 @@ So you are interested in joining the dasher v6 group. What's it all about and ho
 
 ## In detail
 
-Dasher is a zooming interface. You point where you want to go, and the display zooms in wherever you point. The world into which you are zooming is painted with letters, so that any point you zoom in on corresponds to a piece of text. The more you zoom in, the longer the piece of text you have written. You choose what you write by choosing where to zoom.
+Dasher is a zooming interface. Point where you want to go, and the display zooms in wherever you point. The world into which you are zooming is painted with letters, so that any point you zoom in on corresponds to a piece of text. The more you zoom in, the longer the piece of text you have written. You choose what you write by choosing where to zoom.
 
 In the example to the right, the user is writing "Hello,_how_are_you?". ![Dasher gif](http://www.inference.org.uk/dasher/images/newdasher.gif)
 
